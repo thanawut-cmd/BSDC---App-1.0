@@ -1,0 +1,5 @@
+{
+  "name": "BSDC - APP",
+  "description": "A user interface replica of a doctor discovery mobile application, allowing users to search for doctors, view promotions, see recommended practitioners, and browse treatment categories.",
+  "requestFramePermissions": []
+}

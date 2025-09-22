@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" class="scrollbar-hide">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctor Discovery App</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#6094BB',
+              accent: '#EC4899',
+              'category-icon': '#F59E0B',
+              'text-heading': '#6094BB',
+              'text-body': '#000000',
+              'text-link': '#009FE3',
+              'text-secondary': '#6B7280',
+              'background-page': '#F6F9FC',
+              'background-card': '#F1F8FC',
+              'background-card-hover': '#E8F3FA',
+              'tag-background': '#ECF3F9',
+            },
+            fontFamily: {
+              sans: ['Prompt', 'sans-serif'],
+              heading: ['Prompt', 'sans-serif'],
+              body: ['Prompt', 'sans-serif'],
+            },
+            fontSize: {
+              'heading-lg': '32px',
+              'heading-md': '24px',
+              'body': '16px',
+              'caption': '14px',
+            },
+            fontWeight: {
+              bold: '700',
+              semibold: '600',
+              regular: '400',
+            },
+            borderRadius: {
+              sm: '4px',
+              md: '8px',
+              lg: '12px',
+            },
+            boxShadow: {
+              card: '0 4px 14px 0 rgba(96, 148, 187, 0.1)',
+            }
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://aistudiocdn.com/react@^19.1.1",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+          "react/": "https://aistudiocdn.com/react@^19.1.1/"
+        }
+      }
+    </script>
+    <style>
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .scrollbar-hide {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+      }
+      body {
+        font-family: 'Prompt', sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
