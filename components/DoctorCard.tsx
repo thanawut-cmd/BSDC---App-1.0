@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import type { Doctor } from '../types';
 import { StarIcon, AwardIcon, ClinicIcon } from './icons';
 
@@ -7,13 +8,29 @@ interface DoctorCardProps {
 }
 
 const DoctorCard: React.FC<DoctorCardProps> = ({ doctor }) => {
+  const navigate = useNavigate();
+
+  const handleCardClick = () => {
+    navigate(`/doctor/${doctor.id}`);
+  };
+
   return (
-    <div className="w-full h-full bg-white rounded-lg p-3 shadow-card flex space-x-3">
+    <div className="relative">
+      {/* Recommended Badge for recommended doctors in Recommended section */}
+      {doctor.isRecommended && (
+        <div className="absolute top-2 -left-2 bg-primary text-white text-[10px] px-2 py-0.5 rounded-full font-semibold z-20 shadow-md">
+          แนะนำ
+        </div>
+      )}
+      <div
+        className="w-full h-full bg-white rounded-lg p-3 shadow-card flex space-x-3 cursor-pointer hover:shadow-lg transition-shadow"
+        onClick={handleCardClick}
+      >
       <div className="flex-shrink-0">
-        <img 
-          src={doctor.imageUrl} 
-          alt={doctor.name} 
-          className="w-24 h-full rounded-md object-cover" 
+        <img
+          src={doctor.imageUrl}
+          alt={doctor.name}
+          className="w-24 h-full rounded-md object-cover"
         />
       </div>
 
@@ -26,7 +43,7 @@ const DoctorCard: React.FC<DoctorCardProps> = ({ doctor }) => {
             <span className="truncate">{doctor.clinic}</span>
           </div>
         </div>
-        
+
         {/* Middle Group: Rating and Specialty */}
         <div className="space-y-0.5">
           <div className="flex items-center text-sm text-text-secondary">
@@ -52,6 +69,7 @@ const DoctorCard: React.FC<DoctorCardProps> = ({ doctor }) => {
           <div className="absolute inset-y-0 right-0 w-12 bg-gradient-to-r from-transparent to-white pointer-events-none" />
         </div>
       </div>
+    </div>
     </div>
   );
 };

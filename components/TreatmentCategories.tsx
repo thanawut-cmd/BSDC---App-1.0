@@ -7,12 +7,14 @@ import { categories } from '../data';
 const TreatmentCategories: React.FC = () => {
   return (
     <div>
-      <SectionHeader 
-        icon={<GridIcon className="w-8 h-8 text-white bg-category-icon rounded-full p-1.5" />} 
-        title="Treatment categories" 
-      />
-      <div className="px-4 lg:px-8 mt-4">
-        <div className="grid grid-cols-4 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-8 gap-4">
+      <div className="px-4 lg:px-8">
+        <SectionHeader
+          icon={<GridIcon className="w-8 h-8 text-white bg-category-icon rounded-full p-1.5" />}
+          title="Treatment categories"
+        />
+      </div>
+      <div className="mt-4">
+        <div className="flex justify-around items-start">
           {categories.map(category => (
             <CategoryIcon key={category.id} category={category} />
           ))}

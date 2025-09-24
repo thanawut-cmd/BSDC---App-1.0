@@ -37,15 +37,16 @@ const RecommendedDoctors: React.FC = () => {
 
 
   return (
-    <div>
-      <SectionHeader 
-        icon={<HeartIcon className="w-8 h-8 text-white bg-accent rounded-full p-2" />} 
-        title="Recommended doctors" 
+    <div className="px-4 lg:px-8">
+      <SectionHeader
+        icon={<HeartIcon className="w-8 h-8 text-white bg-accent rounded-full p-2" />}
+        title="Recommended doctors"
+        seeAllLink="/recommended-doctors"
       />
-      <div className="pl-4 lg:pl-8">
-        <div 
+      <div>
+        <div
           ref={scrollContainerRef}
-          className="flex items-stretch space-x-4 overflow-x-auto pb-4 -mb-4 scrollbar-hide cursor-grab"
+          className="flex items-stretch gap-4 overflow-x-auto pb-4 -mb-4 -mx-4 px-4 lg:-mx-8 lg:px-8 scrollbar-hide cursor-grab"
           onMouseDown={onMouseDown}
           onMouseLeave={onMouseLeaveOrUp}
           onMouseUp={onMouseLeaveOrUp}

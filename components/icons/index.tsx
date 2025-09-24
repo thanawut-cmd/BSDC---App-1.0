@@ -40,16 +40,10 @@ export const HeartIcon: React.FC<{ className?: string }> = ({ className }) => (
 
 export const GridIcon: React.FC<{ className?: string }> = ({ className }) => (
   <svg xmlns="http://www.w3.org/2000/svg" className={className} viewBox="0 0 24 24" fill="currentColor">
-    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM9.5 14.5v-5h5v5h-5zm0-6.5h5v5h-5v-5zm-1.5 6.5v-5h-5v5h5zm6.5-6.5h5v5h-5v-5z" transform="scale(0.8) translate(3,3)" />
-    <circle cx="6.5" cy="6.5" r="1.5" />
-    <circle cx="11.5" cy="6.5" r="1.5" />
-    <circle cx="16.5" cy="6.5" r="1.5" />
-    <circle cx="6.5" cy="11.5" r="1.5" />
-    <circle cx="11.5" cy="11.5" r="1.5" />
-    <circle cx="16.5" cy="11.5" r="1.5" />
-    <circle cx="6.5" cy="16.5" r="1.5" />
-    <circle cx="11.5" cy="16.5" r="1.5" />
-    <circle cx="16.5" cy="16.5" r="1.5" />
+    <rect x="4" y="4" width="6" height="6" rx="1" />
+    <rect x="14" y="4" width="6" height="6" rx="1" />
+    <rect x="4" y="14" width="6" height="6" rx="1" />
+    <rect x="14" y="14" width="6" height="6" rx="1" />
   </svg>
 );
 
@@ -79,7 +73,7 @@ export const VideoIcon: React.FC<{ className?: string }> = ({ className }) => (
 
 export const AcneIcon: React.FC<{ className?: string }> = ({ className }) => (
     <svg viewBox="0 0 100 100" className={className} xmlns="http://www.w3.org/2000/svg">
-      <circle cx="50" cy="50" r="48" fill="white" stroke="#E5E7EB" strokeWidth="2" />
+      <circle cx="50" cy="50" r="48" fill="white" />
       <path d="M60,30 A20,20 0,0,1 40,60" fill="none" stroke="#F87171" strokeWidth="3"/>
       <circle cx="45" cy="45" r="4" fill="#F87171"/>
       <circle cx="65" cy="55" r="3" fill="#FCA5A5"/>
@@ -92,7 +86,7 @@ export const AcneIcon: React.FC<{ className?: string }> = ({ className }) => (
 
 export const WeightIcon: React.FC<{ className?: string }> = ({ className }) => (
     <svg viewBox="0 0 100 100" className={className} xmlns="http://www.w3.org/2000/svg">
-        <circle cx="50" cy="50" r="48" fill="white" stroke="#E5E7EB" strokeWidth="2"/>
+        <circle cx="50" cy="50" r="48" fill="white"/>
         <path d="M50 30 C 65 30, 75 45, 75 55 C 75 75, 60 90, 50 90 C 40 90, 25 75, 25 55 C 25 45, 35 30, 50 30 Z" fill="#E0F2F1"/>
         <path d="M30 55 L 70 55" stroke="#4DB6AC" strokeWidth="4" strokeLinecap="round"/>
         <path d="M35 50 L 65 60" stroke="#EF5350" strokeWidth="3" strokeLinecap="round"/>
@@ -104,7 +98,7 @@ export const WeightIcon: React.FC<{ className?: string }> = ({ className }) => (
 
 export const HairIcon: React.FC<{ className?: string }> = ({ className }) => (
     <svg viewBox="0 0 100 100" className={className} xmlns="http://www.w3.org/2000/svg">
-        <circle cx="50" cy="50" r="48" fill="white" stroke="#E5E7EB" strokeWidth="2"/>
+        <circle cx="50" cy="50" r="48" fill="white"/>
         <path d="M30 80 C 30 60, 70 60, 70 80" fill="#FEE2E2" stroke="#FECACA" strokeWidth="2"/>
         <path d="M40 70 Q 42 50, 45 70" stroke="#713F12" strokeWidth="3" fill="none" strokeLinecap="round"/>
         <path d="M50 70 Q 52 50, 55 70" stroke="#713F12" strokeWidth="3" fill="none" strokeLinecap="round"/>
@@ -116,7 +110,7 @@ export const HairIcon: React.FC<{ className?: string }> = ({ className }) => (
 
 export const AestheticsIcon: React.FC<{ className?: string }> = ({ className }) => (
     <svg viewBox="0 0 100 100" className={className} xmlns="http://www.w3.org/2000/svg">
-        <circle cx="50" cy="50" r="48" fill="white" stroke="#E5E7EB" strokeWidth="2"/>
+        <circle cx="50" cy="50" r="48" fill="white"/>
         <circle cx="50" cy="50" r="20" fill="#FEF3C7"/>
         <circle cx="42" cy="45" r="3" fill="#374151"/>
         <circle cx="58" cy="45" r="3" fill="#374151"/>
